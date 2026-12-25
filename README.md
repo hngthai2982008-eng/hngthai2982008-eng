@@ -14,7 +14,7 @@ Built with AI agents and checked by automated tests after every push. Each proje
 <td width="50%" valign="top">
 <a href="https://github.com/hngthai2982008-eng/willow-dental"><img src="images/willow.jpg" width="100%" alt="Home page of a fictional dental clinic"></a>
 <h3><a href="https://github.com/hngthai2982008-eng/willow-dental">Willow Dental</a></h3>
-<p>A dental clinic site with a booking demo. If two guests want the same time, the database gives it to only one of them.</p>
+<p>A dental clinic site with a booking demo. If two guests want the same dentist at the same time, the database gives the slot to only one of them.</p>
 <p>Next.js · TypeScript · PostgreSQL</p>
 <a href="https://github.com/hngthai2982008-eng/willow-dental/actions/workflows/check.yml"><img src="https://github.com/hngthai2982008-eng/willow-dental/actions/workflows/check.yml/badge.svg" alt="Status of the Willow checks"></a>
 </td>
